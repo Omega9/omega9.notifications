@@ -1,0 +1,8 @@
+{
+  "id": "omega9.notifications",
+  "type": "widget",
+  "title": "Notifications",
+  "description": "Your Windows notifications menu",
+  "version": 1,
+  "released": "2026-12-24"
+}
